@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>طلبك في Seniors Edition'27</title>
+<meta name="description" content="اكتب الـ ID بتاعك وشوف تفاصيل طلبك.">
+<meta name="theme-color" content="#3b1a78">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='5' y='2' width='22' height='28' rx='4' fill='%23fff'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='%23d3203a'>♥</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Readex+Pro:wght@400;600&display=swap">
+<style>
+:root{--felt:#3b1a78;--deep:#29105a;--sun:#ffcb2e;--heart:#d3203a;--paper:#fff;--ink:#1f1235;--soft:#66597f}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--felt);color:#fff;font:400 17px/1.6 "Readex Pro",Tahoma,sans-serif;display:flex;flex-direction:column;align-items:center;padding:36px 18px 28px}
+main{width:100%;max-width:430px;flex:1}
+h1{font:400 clamp(38px,11vw,52px)/1.15 Lalezar,Tahoma,sans-serif;margin:0 0 6px;color:var(--sun)}
+.lead{margin:0 0 22px}
+label{display:block;font-weight:600;margin-bottom:8px}
+.row{display:flex;gap:10px}
+input{flex:1;min-width:0;height:58px;border:3px solid #fff;border-radius:12px;background:#fff;color:var(--ink);font:600 23px "Readex Pro",Tahoma,sans-serif;letter-spacing:2px;text-align:center;direction:ltr}
+input::placeholder{color:#8d82a3;font-weight:400}
+button{height:58px;padding:0 22px;border:0;border-radius:12px;background:var(--sun);color:var(--ink);font:600 18px "Readex Pro",Tahoma,sans-serif;cursor:pointer;white-space:nowrap}
+button:disabled{opacity:.65;cursor:default}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+input:focus-visible{outline-offset:0;border-color:var(--sun)}
+.msg{background:var(--deep);border-inline-start:5px solid var(--sun);padding:12px 16px;margin:18px 0 0;border-radius:4px}
+.card{position:relative;margin-top:28px;background:var(--paper);color:var(--ink);border-radius:20px;padding:64px 26px 66px;animation:deal .45s cubic-bezier(.2,.8,.3,1)}
+.pip{position:absolute;font:400 25px/1 Lalezar,Tahoma,sans-serif;color:var(--heart);text-align:center;direction:ltr}
+.pip span{display:block;font-family:"Segoe UI Symbol",Arial,sans-serif;font-size:20px;margin-top:2px}
+.pip.a{top:16px;left:18px}.pip.b{bottom:16px;right:18px;transform:rotate(180deg)}
+.card h2{font:400 31px/1.25 Lalezar,Tahoma,sans-serif;margin:0 0 16px;overflow-wrap:anywhere;outline:0}
+dl{margin:0}
+dl div{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border-top:1px solid #e3deec}
+dt{color:var(--soft);flex:none}
+dd{margin:0;font-weight:600;text-align:end;overflow-wrap:anywhere}
+dd bdi{display:block}
+.total dd{color:var(--heart);font-size:21px}
+@keyframes deal{from{transform:perspective(900px) rotateY(85deg)}to{transform:none}}
+.help{width:100%;max-width:430px;margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:#0b6b3a;color:#fff;text-decoration:none;border-radius:14px;padding:14px 18px}
+.help b{display:block;font-weight:600}
+.help svg{flex:none;width:34px;height:34px}
+.num{direction:ltr;unicode-bidi:isolate}
+@media (prefers-reduced-motion:reduce){.card{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>شوف طلبك</h1>
+  <p class="lead">اكتب الـ ID بتاعك وهتظهرلك تفاصيل طلب Seniors Edition'27.</p>
+  <form id="f" novalidate>
+    <label for="id">الـ ID</label>
+    <div class="row">
+      <input id="id" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="2300000" aria-describedby="msg">
+      <button id="go">اعرض طلبي</button>
+    </div>
+  </form>
+  <p class="msg" id="msg" role="status" hidden></p>
+  <section class="card" id="card" hidden>
+    <div class="pip a" aria-hidden="true">27<span>♥</span></div>
+    <h2 id="name" tabindex="-1" dir="auto"></h2>
+    <dl id="list"></dl>
+    <div class="pip b" aria-hidden="true">27<span>♥</span></div>
+  </section>
+</main>
+<a class="help" id="wa" href="https://wa.me/201022806346" target="_blank" rel="noopener">
+  <span><b>لو محتاج تعديل كلم محمود حالا</b><span class="num">01022806346</span></span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.6.800-.8 1-.3.2-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300c-.2.300-.9.900-.9 2.200s1 2.500 1.100 2.700 1.900 2.900 4.600 4.100c1.700.7 2.400.8 3.200.7.500-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.3-.2-.5-.3z"/></svg>
+</a>
+<script>
+const $=i=>document.getElementById(i), enc=new TextEncoder();
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("");
+const un64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const digits=s=>s.replace(/[٠-٩]/g,d=>d.charCodeAt(0)-1632).replace(/[۰-۹]/g,d=>d.charCodeAt(0)-1776).replace(/\D/g,"");
+let store;
+const load=()=>store??=fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(e=>{store=null;throw e});
+async function find(id){
+  const d=await load();
+  const base=await crypto.subtle.importKey("raw",enc.encode(id),"PBKDF2",false,["deriveBits"]);
+  const bits=await crypto.subtle.deriveBits({name:"PBKDF2",hash:"SHA-256",salt:un64(d.salt),iterations:d.iter},base,384);
+  const rec=d.rows[hex(bits.slice(0,16))];
+  if(!rec) return null;
+  const key=await crypto.subtle.importKey("raw",bits.slice(16),"AES-GCM",false,["decrypt"]);
+  const raw=un64(rec);
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:raw.slice(0,12)},key,raw.slice(12))));
+}
+function line(k,v,cls){
+  const w=document.createElement("div"),t=document.createElement("dt"),d=document.createElement("dd");
+  if(cls) w.className=cls;
+  t.textContent=k;
+  for(const p of [].concat(v)){const b=document.createElement("bdi");b.textContent=p;d.append(b)}
+  w.append(t,d); $("list").append(w);
+}
+function say(t){$("msg").textContent=t;$("msg").hidden=!t}
+$("id").addEventListener("input",e=>{const v=digits(e.target.value);if(v!==e.target.value)e.target.value=v});
+$("f").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const id=digits($("id").value);
+  $("card").hidden=true; say(""); $("wa").href="https://wa.me/201022806346";
+  if(id.length!==7){say("الـ ID لازم يكون 7 أرقام.");$("id").focus();return}
+  $("wa").href="https://wa.me/201022806346?text="+encodeURIComponent("السلام عليكم، محتاج تعديل في طلب Seniors Edition'27.\nالـ ID: "+id);
+  $("go").disabled=true;
+  try{
+    const o=await find(id);
+    if(!o){say("مفيش طلب بالـ ID ده. راجع الرقم، ولو صح كلم محمود من الزرار اللي تحت.");return}
+    $("name").textContent=o.n; $("list").replaceChildren();
+    line("الـ ID",id);
+    for(const [g,s] of o.i) line(g,s);
+    if(o.m) line("المقاسات",o.m.split(" / "));
+    line("الإضافات",o.x.length?o.x:"مفيش");
+    line("الفرع",o.b);
+    line("الإجمالي",o.t.toLocaleString("en")+" جنيه","total");
+    $("card").hidden=false; $("name").focus({preventScroll:true});
+    $("card").scrollIntoView({block:"nearest"});
+  }catch(_){say("التفاصيل محملتش. اتأكد من النت وجرب تاني.")}
+  finally{$("go").disabled=false}
+});
+</script>
+</body>
+</html>
