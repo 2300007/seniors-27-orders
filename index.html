@@ -38,7 +38,6 @@ dl div{display:flex;justify-content:space-between;gap:18px;padding:10px 0;border
 dt{color:var(--soft);flex:none}
 dd{margin:0;font-weight:600;text-align:end;overflow-wrap:anywhere}
 dd bdi{display:block}
-.near dd{color:var(--felt)}
 .total dd{color:var(--heart);font-size:21px}
 @keyframes deal{from{transform:perspective(900px) rotateY(85deg)}to{transform:none}}
 .help{width:100%;max-width:430px;margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:#0b6b3a;color:#fff;text-decoration:none;border-radius:14px;padding:14px 18px}
@@ -111,7 +110,6 @@ $("f").addEventListener("submit",async e=>{
     line("الـ ID",id);
     for(const [g,s] of o.i) line(g,s);
     if(o.m) line("المقاسات",o.m.split(" / "));
-    if(o.s) line("أقرب مقاس",o.s,"near");
     line("الإضافات",o.x.length?o.x:"مفيش");
     line("الفرع",o.b);
     line("الإجمالي",o.t.toLocaleString("en")+" جنيه","total");
